@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Page title shown in the browser tab -->
+  <title>Visit Alexandria</title>
+  <!-- Favicon (small icon in the browser tab). Replace with your own file if you want, e.g. href="favicon.ico" -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='orange'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='white' font-family='Arial'>A</text></svg>">
+
+  <style>
+    /* Page background */
+    body {
+      background-color: powderblue;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px 30px;
+    }
+
+    /* Header (id selector) */
+    #myHeader {
+      background-color: lightblue;
+      padding: 10px 20px;
+    }
+    #myHeader h1 {
+      color: blue;
+      margin: 5px 0;
+    }
+    #myHeader p {
+      margin: 5px 0 10px;
+    }
+
+    /* About section: image on the left, text on the right */
+    .about {
+      overflow: hidden;
+      margin-top: 20px;
+    }
+    .about img {
+      float: left;
+      margin-right: 20px;
+    }
+    .highlight {
+      color: red;
+      font-weight: bold;
+    }
+
+    /* Cards (class selector) */
+    .city {
+      background-color: tomato;
+      color: white;
+      border: 2px solid darkred;
+      padding: 10px 15px;
+      margin: 10px;
+      width: 40%;
+      float: left;
+    }
+    .cards {
+      overflow: hidden;
+    }
+
+    /* Two columns: Things To Do / How To Get There */
+    .columns {
+      overflow: hidden;
+      margin-top: 20px;
+    }
+    .col {
+      float: left;
+      width: 45%;
+    }
+
+    /* Table */
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid black;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: steelblue;
+      color: white;
+    }
+    td {
+      background-color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <div id="myHeader">
+    <h1>Visit Alexandria</h1>
+    <p>The Pearl of the Mediterranean</p>
+  </div>
+
+  <hr>
+
+  <!-- About the city -->
+  <div class="about">
+    <img src="alexandria.jpg" alt="View of Alexandria and the Mediterranean sea" width="300" height="200">
+    <h2>About the City</h2>
+    <p>
+      Alexandria was founded by Alexander the Great and is known as the
+      <span class="highlight">Pearl of the Sea</span>.
+      It is full of history, beaches and great food.
+    </p>
+    <p>
+      <a href="https://en.wikipedia.org/wiki/Alexandria" target="_blank">Learn more on Wikipedia</a><br>
+      <small>(opens in a new tab)</small>
+    </p>
+  </div>
+
+  <!-- Famous places -->
+  <h2>Famous Places</h2>
+  <div class="cards">
+    <div class="city">
+      <h3>Bibliotheca Alexandrina</h3>
+      <p>A modern library and a symbol of the ancient Library of Alexandria.</p>
+    </div>
+    <div class="city">
+      <h3>Qaitbay Citadel</h3>
+      <p>A 15th century fort built on the Mediterranean shore.</p>
+    </div>
+  </div>
+
+  <!-- Things to do / How to get there -->
+  <div class="columns">
+    <div class="col">
+      <h2>Things To Do</h2>
+      <ul>
+        <li>Walk along the Corniche</li>
+        <li>Eat fresh seafood</li>
+        <li>Visit the Roman Amphitheatre</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h2>How To Get There</h2>
+      <ol>
+        <li>Book a train ticket</li>
+        <li>Arrive at Misr Station</li>
+        <li>Take a tram to the city center</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- Weekly plan table -->
+  <h2>Weekly Plan</h2>
+  <table>
+    <tr>
+      <th>Day</th>
+      <th>Place</th>
+      <th>Time</th>
+    </tr>
+    <tr>
+      <td>Friday</td>
+      <td>Bibliotheca Alexandrina</td>
+      <td>10:00 AM</td>
+    </tr>
+    <tr>
+      <td>Saturday</td>
+      <td>Qaitbay Citadel</td>
+      <td>12:00 PM</td>
+    </tr>
+    <tr>
+      <td>Sunday</td>
+      <td>Stanley Bridge</td>
+      <td>06:00 PM</td>
+    </tr>
+  </table>
+
+  <hr>
+
+  <!-- Contact -->
+  <h2>Contact Us</h2>
+  <p>Made by: (Haidy Mohamed)</p>
+  <p>Course: Web Programming 1</p>
+  <p>Open <a href="https://example.com">Example</a></p>
+
+</body>
+</html>
